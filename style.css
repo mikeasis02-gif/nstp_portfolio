@@ -1,0 +1,233 @@
+body{
+margin: 0;
+padding: 0;
+background-color: rgb(17, 16, 16);
+color: white;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+main{
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 2500px;
+flex-direction: column;
+gap: 30px;
+}
+.navheader .navcontainer{
+position: fixed;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+width: 100%;
+background-color: rgb(32, 30, 30);
+border-color: orange;
+border-style: solid;
+border-width: 1px;
+border-top: 0px;
+border-left: 0px;
+border-right: 0px;
+
+}
+.navcontainer .uldatails{
+margin-right: 25px;
+list-style: none;
+flex-wrap: nowrap;
+}
+.uldatails a{
+flex-wrap: nowrap;
+text-decoration: none;
+color: white;
+margin: 5px;
+}
+.navcontainer .logo{
+display: flex;
+justify-content: center;
+font-size: 20px;
+font-weight: 500;
+margin-left: 20px ;
+color:orange
+}
+.uldatails a:hover{
+color:orange;
+
+}
+.uldatails a:active{
+color: rgb(128, 86, 9);
+}
+
+main .profile{
+
+background-color:rgb(32, 30, 30) ;
+width: 1000px;
+height: 500px;
+border-style: solid;
+border-color: orange;
+border-width: 1px;
+border-radius: 10px;
+padding: 20px;
+margin-top: 100px;
+
+
+}
+
+main .profile .nameStudent{
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+flex-wrap: wrap;
+flex-direction: column;
+gap: 10px;
+}
+
+.profile .profileDetails{
+display: flex;
+}
+.name{
+font-size: 40px;
+font-weight: 800;
+margin-left: 20px ;
+color:orange
+}
+
+.hrprofile{
+color: orange;
+background-color: orange;
+border-color: orange;
+}
+
+.profile .otherDetails{
+display: flex;
+flex-direction: column;
+gap: 30px;
+font-size: larger;
+}
+.profile .otherDetails .otherName{
+
+font-size: smaller;
+color: orange;
+
+}
+
+@media screen and (max-width: 1000px) {
+    main .profile{
+        width: 90%;
+        height: auto;
+    }
+    .profile .profileDetails{
+        flex-direction: column;
+        align-items: center;
+    }
+    .profile .otherDetails{
+        gap: 10px;
+    }
+
+    .Abouts{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .Modulescontainers{
+        width: 90%;
+        height: auto;
+    }
+}
+
+main .Abouts{
+width: 100%;
+display: flex;
+justify-content:space-evenly;
+}
+
+main .About{
+background-color:rgb(32, 30, 30) ;
+width: 500px auto;
+height: 290px auto;
+border-style: solid;
+border-color: orange;
+border-width: 1px;
+border-radius: 10px;
+padding: 20px;
+max-width: 500px;
+}
+.About .LogoAbout{
+display: flex;
+justify-content: center;
+font-size: 25px;
+font-weight: 800;
+margin-left: 20px ;
+color:orange
+}
+
+.About .hrAbout{
+border-color: orange;
+}
+.About .Aboutparagraph{
+text-align:justify;
+}
+
+.reflogo{
+color: orange;
+font-size: 40px;
+font-weight: 900;
+
+}
+
+.mainmodules{
+width: 100%;
+height: auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 50px;
+}
+
+.reflectioncontainer{
+width: auto;
+max-width: 500px;
+height: auto;
+border-style: solid;
+border-width: 1px;
+border-color: orange;
+background-color: rgb(32, 30, 30) ;
+border-radius: 10px;
+padding: 10px;
+min-height: 400px;
+}
+
+.reflogocontainer{
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+.module{
+display: flex;
+justify-content: center;
+align-items: center;
+color: orange;
+font-weight: 900;
+}
+
+.reflectioncontainer .refhr{
+border-color: orange;
+}
+
+.paragraph{
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: justify;
+
+}
+
+.mar{
+margin-top: 100px;
+
+}
